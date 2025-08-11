@@ -1,0 +1,8 @@
+﻿:root {
+  --light-blue: rgb(32, 140, 197);
+}
+
+.title {
+  text-align: center;
+  color: var(--light-blue);
+}
